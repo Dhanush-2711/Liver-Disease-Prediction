@@ -40,7 +40,7 @@ aspartate_aminotransferase = st.sidebar.slider("AST", 0.0, 500.0, 30.0)
 bilirubin = st.sidebar.slider("Bilirubin", 0.0, 50.0, 10.0)
 cholinesterase = st.sidebar.slider("Cholinesterase", 0.0, 30.0, 10.0)
 cholesterol = st.sidebar.slider("Cholesterol", 2.0, 15.0, 5.0)
-creatinina = st.sidebar.slider("Creatinina", 20.0, 200.0, 80.0)
+creatinina = st.sidebar.slider("Creatinine", 20.0, 200.0, 80.0)
 gamma_glutamyl_transferase = st.sidebar.slider("GGT", 0.0, 300.0, 40.0)
 protein = st.sidebar.slider("Protein", 0.0, 200.0, 30.0)
 
@@ -114,7 +114,7 @@ with tab1:
     **Cholesterol** 
     - Total cholesterol level in the blood, linked to liver lipid metabolism.  
 
-    **Creatinina** 
+    **Creatinine**
     - Waste product level in blood that indicates kidney and liver function.  
 
     **Gamma_Glutamyl_Transferase** 
@@ -131,11 +131,11 @@ with tab2:
     st.dataframe(df.T, use_container_width=True)
 
     disease_info = {
-    "no_disease": "The liver is functioning normally with no visible damage.",
+    " no_disease": "The liver is functioning normally with no visible damage.",
     "suspect_disease": "Mild abnormalities detected. Further medical tests are recommended.",
-    "hepatitis": "A viral infection causing inflammation and damage to the liver.",
-    "fibrosis": "Early stage of liver scarring due to long-term damage.",
-    "cirrhosis": "Severe liver scarring that permanently affects liver function."
+    " hepatitis": "A viral infection causing inflammation and damage to the liver.",
+    " fibrosis": "Early stage of liver scarring due to long-term damage.",
+    " cirrhosis": "Severe liver scarring that permanently affects liver function."
    }
 
     if predict_btn:
